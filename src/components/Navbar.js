@@ -17,6 +17,7 @@ function Navbar() {
       <div>
         <Link to="/" style={{ color: 'white', marginRight: 15, textDecoration: 'none' }}>Accueil</Link>
         <Link to="/events" style={{ color: 'white', marginRight: 15, textDecoration: 'none' }}>Événements</Link>
+        <Link to="/equipements" style={{ color: 'white', marginRight: 15, textDecoration: 'none' }}>Équipements</Link>
         <Link to="/profil" style={{ color: 'white', textDecoration: 'none' }}>Profil</Link>
       </div>
     </nav>
